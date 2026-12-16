@@ -1,0 +1,6 @@
+{
+  "name": "The God of Merit & The Hidden Vault",
+  "description": "A 2-player co-op 2D Christmas escape game featuring real-time movement, security lasers, classic holiday trivia, and Time Machine infiltration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
